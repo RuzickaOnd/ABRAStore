@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_back">Zpět</string>
+    <string name="common_cancel">Zrušit</string>
+    <string name="common_clear">Vymazat</string>
+    <string name="common_close">Zavřít</string>
+    <string name="common_loading">Načítání…</string>
+    <string name="common_retry">Zkusit znovu</string>
+    <string name="common_refresh">Obnovit</string>
+    <string name="common_unknown">Neuvedeno</string>
+    <string name="common_error_title">Něco se pokazilo</string>
+    <string name="common_offline_title">Server je nedostupný</string>
+
+    <!-- Errors -->
+    <string name="error_network">Nelze se připojit k serveru. Zkontrolujte připojení k internetu a adresu serveru.</string>
+    <string name="error_timeout">Server neodpovídá. Zkuste to prosím později.</string>
+    <string name="error_unauthorized">Přihlášení už neplatí nebo k těmto datům nemáte přístup.</string>
+    <string name="error_not_found">Požadovaná data nebyla na serveru nalezena.</string>
+    <string name="error_invalid_server_url">Adresa serveru není platná http(s) adresa.</string>
+    <string name="error_cleartext_not_permitted">Nešifrované spojení je povoleno jen k DEMO serveru ABRA. Použijte adresu https://.</string>
+    <string name="error_serialization">Server vrátil data v neočekávaném formátu.</string>
+    <string name="error_server_code">Chyba serveru (%1$d).</string>
+    <string name="error_server_message">Chyba serveru (%1$d): %2$s</string>
+    <string name="error_unknown">Došlo k neočekávané chybě.</string>
+
+    <!-- Login -->
+    <string name="login_title">Přihlášení do skladu</string>
+    <string name="login_subtitle">Přihlaste se účtem ABRA Gen</string>
+    <string name="login_field_server_url">Adresa API serveru</string>
+    <string name="login_hint_server_url">Adresa API spojení, např. http://server:81/DEMO</string>
+    <string name="login_reset_server_url">Obnovit výchozí adresu serveru</string>
+    <string name="login_field_username">Uživatelské jméno</string>
+    <string name="login_field_password">Heslo</string>
+    <string name="login_show_password">Zobrazit heslo</string>
+    <string name="login_hide_password">Skrýt heslo</string>
+    <string name="login_button_submit">Přihlásit se</string>
+    <string name="login_error_server_url">Zadejte platnou adresu http:// nebo https://</string>
+    <string name="login_error_username_required">Zadejte uživatelské jméno</string>
+    <string name="login_error_password_required">Zadejte heslo</string>
+    <string name="login_error_invalid_credentials">Nesprávné uživatelské jméno nebo heslo.</string>
+    <string name="login_error_connection_not_found">API spojení nebylo nalezeno. Zkontrolujte adresu serveru.</string>
+
+    <!-- Home -->
+    <string name="home_title">Hlavní nabídka</string>
+    <string name="home_greeting">Dobrý den, %1$s</string>
+    <string name="home_connected_to">Připojeno k %1$s</string>
+    <string name="home_tile_activity_title">Výběr činnosti</string>
+    <string name="home_tile_activity_description">Příjem nebo výdej zboží</string>
+    <string name="home_tile_store_info_title">Informace ze skladu</string>
+    <string name="home_tile_store_info_description">Vyhledání skladové karty podle názvu, kódu nebo EAN</string>
+    <string name="home_logout">Odhlásit se</string>
+    <string name="home_logout_dialog_title">Odhlásit se?</string>
+    <string name="home_logout_dialog_message">Pro pokračování bude potřeba znovu zadat heslo.</string>
+
+    <!-- Activity selection -->
+    <string name="activity_title">Výběr činnosti</string>
+    <string name="activity_receipt_title">Příjem</string>
+    <string name="activity_receipt_description">Naskladnění zboží z příjemek</string>
+    <string name="activity_issue_title">Výdej</string>
+    <string name="activity_issue_description">Připravujeme</string>
+
+    <!-- Receipt list -->
+    <string name="receipt_list_title">Příjemky k naskladnění</string>
+    <plurals name="receipt_list_count">
+        <item quantity="one">%1$d doklad čeká na naskladnění</item>
+        <item quantity="few">%1$d doklady čekají na naskladnění</item>
+        <item quantity="many">%1$d dokladu čeká na naskladnění</item>
+        <item quantity="other">%1$d dokladů čeká na naskladnění</item>
+    </plurals>
+    <string name="receipt_list_created_at">Vytvořeno %1$s</string>
+    <string name="receipt_list_no_date">Datum vytvoření neznámé</string>
+    <string name="receipt_list_no_firm">Bez firmy</string>
+    <string name="receipt_list_empty_title">Není co naskladnit</string>
+    <string name="receipt_list_empty_message">Žádná příjemka není ve stavu „K naskladnění“.</string>
+
+    <!-- Receipt detail -->
+    <string name="receipt_detail_title">Příjemka %1$s</string>
+    <string name="receipt_detail_first_row">První řádek</string>
+    <string name="receipt_detail_store">Sklad</string>
+    <string name="receipt_detail_article">Artikl</string>
+    <string name="receipt_detail_quantity">Množství</string>
+    <string name="receipt_detail_images">Obrázky</string>
+    <string name="receipt_detail_empty_title">Prázdný doklad</string>
+    <string name="receipt_detail_empty_message">Tato příjemka nemá žádné řádky.</string>
+
+    <!-- Gallery -->
+    <string name="gallery_loading">Načítám obrázky…</string>
+    <string name="gallery_load_failed">Obrázky se nepodařilo načíst.</string>
+    <string name="gallery_image_description">Obrázek %1$d z %2$d: %3$s</string>
+    <string name="gallery_open_image">Otevřít obrázek</string>
+    <string name="gallery_no_images">Obrázky nejsou k dispozici</string>
+
+    <!-- Store card search -->
+    <string name="storecard_search_title">Informace ze skladu</string>
+    <string name="storecard_search_field_label">Název, kód nebo EAN</string>
+    <string name="storecard_search_field_placeholder">např. voda nebo 8590000000015</string>
+    <string name="storecard_search_scan">Skenovat EAN</string>
+    <string name="storecard_search_idle_title">Vyhledejte skladovou kartu</string>
+    <string name="storecard_search_idle_message">Napište alespoň 2 znaky, naskenujte EAN kamerou nebo použijte čtečku terminálu.</string>
+    <string name="storecard_search_empty_title">Žádné skladové karty</string>
+    <string name="storecard_search_empty_message">Výrazu „%1$s“ nic neodpovídá.</string>
+    <string name="storecard_ean_value">EAN %1$s</string>
+
+    <!-- Store card detail -->
+    <string name="storecard_detail_title">Skladová karta</string>
+    <string name="storecard_detail_images">Obrázky</string>
+    <string name="storecard_detail_basic_info">Základní údaje</string>
+    <string name="storecard_detail_code">Kód</string>
+    <string name="storecard_detail_short_name">Zkrácený název</string>
+    <string name="storecard_detail_ean">EAN</string>
+    <string name="storecard_detail_unit">Hlavní jednotka</string>
+    <string name="storecard_detail_category">Kategorie</string>
+    <string name="storecard_detail_vat">Sazba DPH</string>
+    <string name="storecard_detail_vat_value">%1$s %%</string>
+    <string name="storecard_detail_specification">Specifikace</string>
+    <string name="storecard_detail_note">Poznámka</string>
+    <string name="storecard_detail_stock">Zásoba podle skladů</string>
+    <string name="storecard_detail_stock_empty">Karta není naskladněna v žádném skladu.</string>
+    <string name="storecard_detail_stock_total">Celkem</string>
+    <string name="storecard_detail_units">Balení a jednotky</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Skenovat EAN</string>
+    <string name="scanner_hint">Namiřte kameru na čárový kód</string>
+    <string name="scanner_looking_up">Hledám %1$s…</string>
+    <string name="scanner_not_found">Skladová karta s kódem %1$s neexistuje.</string>
+    <string name="scanner_permission_title">Je potřeba přístup ke kameře</string>
+    <string name="scanner_permission_rationale">Kamera slouží jen ke čtení čárových kódů. Obraz se zpracuje v zařízení a nikam se neukládá ani neodesílá.</string>
+    <string name="scanner_permission_grant">Povolit kameru</string>
+    <string name="scanner_permission_denied_title">Přístup ke kameře byl zamítnut</string>
+    <string name="scanner_permission_denied_message">Povolte kameru v nastavení aplikace, nebo zadejte kód do vyhledávání (funguje tam i hardwarová čtečka).</string>
+    <string name="scanner_open_settings">Otevřít nastavení</string>
+    <string name="scanner_no_camera_title">Zařízení nemá kameru</string>
+    <string name="scanner_no_camera_message">Použijte vyhledávací pole – vestavěná čtečka terminálu do něj umí psát.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_language_title">Jazyk</string>
+    <string name="settings_language_system">Podle systému</string>
+    <string name="settings_theme_title">Motiv</string>
+    <string name="settings_theme_system">Podle systému</string>
+    <string name="settings_theme_light">Světlý</string>
+    <string name="settings_theme_dark">Tmavý</string>
+    <string name="settings_version">Verze %1$s</string>
+
+    <!-- Easter egg -->
+    <string name="easter_egg_logo_description">Logo ABRA</string>
+</resources>

@@ -1,0 +1,19 @@
+# Gradle / build
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Local configuration & secrets — never commit
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+*.iml
+/.idea/*
+!/.idea/codeStyles/
+.DS_Store

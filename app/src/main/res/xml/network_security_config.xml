@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Cleartext (HTTP) is disabled globally. The only exception is the ABRA DEMO API host,
+    which is provided over plain HTTP only (see docs/DECISIONS.md, D-004).
+    Certificate transparency stays enabled (default for targetSdk 37).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">82.202.105.112</domain>
+    </domain-config>
+</network-security-config>
